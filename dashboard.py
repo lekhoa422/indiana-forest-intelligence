@@ -7,6 +7,7 @@ USGS Annual NLCD (1985-2024), PyGuidos MSPA, PyLandStats, and Plotly.
 
 from datetime import datetime
 import io
+import json
 from pathlib import Path
 import tempfile
 
