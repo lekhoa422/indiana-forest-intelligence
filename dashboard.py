@@ -1281,7 +1281,7 @@ with st.sidebar:
     _cloud_sa, _cloud_proj = _load_gee_service_account_from_secrets()
     if _cloud_sa:
         gee_project_input = _cloud_proj
-        st.caption(f"Cloud Earth Engine active (`{gee_project_input or 'service-account'}`)")
+        st.caption("Cloud Earth Engine active")
     else:
         gee_project_input = st.text_input(
             "Google Earth Engine Project ID",
@@ -1376,7 +1376,7 @@ c_area_ha = np.pi * (c_rad_m ** 2) / 10000.0
 # Executive Header Banner
 # ---------------------------------------------------------------------------
 gee_pill = (
-    f'<span class="pill pill-green">&#9679; Earth Engine Live ({gee_project_input or "default"})</span>'
+    '<span class="pill pill-green">&#9679; Earth Engine Live</span>'
     if gee_ok
     else f'<span class="pill pill-amber">&#9679; Earth Engine Offline — {gee_msg}</span>'
 )
