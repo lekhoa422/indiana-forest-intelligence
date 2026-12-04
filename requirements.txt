@@ -1,0 +1,16 @@
+earthengine-api
+geemap
+numpy
+pandas
+rasterio
+pyproj
+pylandstats
+pyguidos
+scipy
+shapely
+matplotlib
+plotly
+folium
+streamlit-folium
+pillow
+streamlit

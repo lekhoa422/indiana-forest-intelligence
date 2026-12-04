@@ -1,0 +1,23 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local outputs & downloaded rasters
+indiana_frag_output/
+raster_downloads/
+*.tif
+*.tiff
+*.csv
+
+# Secrets / environment
+.env
+.streamlit/secrets.toml
+*service-account*.json
+*service_account*.json
+*-key.json
